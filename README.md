@@ -1,16 +1,14 @@
-## Hi there 👋
+# Mateusz Kropidłowski
 
-<!--
-**Wordikk/Wordikk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-Stack .NET Developer. I build software that connects industrial machines with cloud applications: machine-side .NET services, ASP.NET Core APIs and React interfaces.
 
-Here are some ideas to get you started:
+**Portfolio:** [mateuszkropidlowski.dev](https://mateuszkropidlowski.dev) · [Wersja polska](https://mateuszkropidlowski.dev/pl/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected work
+
+- [MyESP — service platform](https://mateuszkropidlowski.dev/work/myesp/) — React interfaces, ASP.NET Core APIs and .NET services for laser cutting machines, deployed on Azure.
+- [Portfolio source](https://github.com/Wordikk/portfolio) — bilingual Astro site with the case study and both CVs.
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/mateusz-kropid%C5%82owski-976a8823a/) · mateusz.kropidlowski99@gmail.com
